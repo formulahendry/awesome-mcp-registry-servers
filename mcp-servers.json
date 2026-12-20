@@ -347,6 +347,34 @@
                     "is_latest": true
                 }
             }
+        },
+        {
+            "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+            "name": "SealedIn MCP",
+            "description": "Free, no-registration model and documentation discovery for a privacy-focused AI router, including uncensored models and abliterated routes.",
+            "status": "active",
+            "repository": {
+                "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+                "source": "github"
+            },
+            "version": "0.2.0",
+            "packages": [
+                {
+                    "registry_type": "npm",
+                    "registry_base_url": "https://registry.npmjs.org",
+                    "identifier": "sealedin-mcp",
+                    "version": "0.2.0",
+                    "transport": {
+                        "type": "stdio"
+                    }
+                }
+            ],
+            "remotes": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://sealedin-mcp.vercel.app/mcp"
+                }
+            ]
         }
     ]
 }
